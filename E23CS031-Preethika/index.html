@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Fee Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>College Fee Calculator</h2>
+
+    <div class="panel">
+        
+        <div class="form-section">
+            <label>Base Tuition Fee (₹)</label>
+            <input type="number" id="tuition" placeholder="Enter tuition fee">
+
+            <label>Semester</label>
+            <select id="semester">
+                <option value="">Select Semester</option>
+                <option value="1">Semester 1</option>
+                <option value="2">Semester 2</option>
+                <option value="3">semester 3</option>
+                <option value="4">semester 4</option>
+            </select>
+
+            <h4>Add-on Services</h4>
+            <label><input type="checkbox" value="50000" class="addon"> Hostel Fee (₹50,000)</label>
+            <label><input type="checkbox" value="10000" class="addon"> Bus Fee (₹10,000)</label>
+            <label><input type="checkbox" value="3000" class="addon"> Exam Fee (₹3,000)</label>
+
+            <p class="error" id="errorMsg"></p>
+
+            <button id="calculateBtn">Calculate</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+      
+        <div class="result-section">
+            <h3>Fee Breakdown</h3>
+            <div id="result"></div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
